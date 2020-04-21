@@ -1,1 +1,1 @@
-Welcome to the SCE-RPC wiki!
+Welcome to the SCE-RPC wiki! Here, we intend to cover how the the [Core-v4](https://github.com/SCE-Development/Core-v4/) communicates to peripherals in the club.
