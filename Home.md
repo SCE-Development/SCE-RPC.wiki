@@ -8,7 +8,7 @@
 ## Contents
 ### [Getting Started](https://github.com/SCE-Development/SCE-RPC/wiki/Getting-Started)
 
-### [Generating Code](https://github.com/SCE-Development/SCE-RPC/wiki/Getting-Started)
+### [Generating Code](https://github.com/SCE-Development/SCE-RPC/wiki/Generating-Code)
 
 ### [Our Code Structure](https://github.com/SCE-Development/SCE-RPC/wiki/Our-Code-Structure)
 
