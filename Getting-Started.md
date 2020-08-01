@@ -21,6 +21,14 @@ All python and node dependencies should be installed and the project should be r
 
 ## Running the project
 From the top of the SCE-RPC folder:
+### Activate virtual environment
+For MacOS and Linux: `source modules/bin/activate`
+
+If Windows:
+1. Open Command Prompt and go to SCE-RPC folder: `cd SCE-RPC`
+1. Activate virtual environment: `modules\Scripts\activate.bat`
+
+### Run the RPC Servers and Client API
 ```sh
 # To run the SCE-RPC API for other projects to interact with it:
 npm run start
