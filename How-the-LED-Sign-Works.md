@@ -23,7 +23,8 @@ If you have done the above step correctly, you should see an output on the scree
 
 ## 2: Interacting with the pi
 1. Open a terminal on the pi
-1. Run the command `hostname -I` and take note of the IP address of the pi.
+1. Run the command `ifconfig` and take note of the IP address of the pi (see below)
+![image](https://media.discordapp.net/attachments/682337710173585419/741011136585007264/image0.jpg)
 1. Doing `ls`, we should see a directory with a name like `sce-led-sign`.
 1. `cd` into it, and doing it again we should see a file called `led_sign_server.py`
 1. Run the file with `python3 led_sign_server.py`. You should see something like
